@@ -1,2 +1,3 @@
 # tiatia
-This is my first
+This is my first Git Repository
+Author Tasfia Rahman
